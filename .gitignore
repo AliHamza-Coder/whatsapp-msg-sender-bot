@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Virtual Environment
+myenv/
+venv/
+env/
+
+# WhatsApp Session Data (DO NOT REMOVE FROM IGNORE)
+# These contain your login cookies and personal data
+whatsapp_session/
+state.json
+tags.json
+
+# Tool specific
+.qodo/
+.zencoder/
+.zenflow/
+.vscode/
+.idea/
+.gemini/
+.agents/

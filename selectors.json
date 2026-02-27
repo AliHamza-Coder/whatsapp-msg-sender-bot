@@ -1,0 +1,12 @@
+{
+    "search_box": "xpath=//div[@contenteditable='true'][@data-tab='3']",
+    "chat_list_pane": "xpath=//div[@id='pane-side']",
+    "chat_titles": "xpath=//div[@role='listitem']//span[@title]",
+    "message_box": "xpath=//div[@contenteditable='true'][@data-tab='10']",
+    "unread_badge": "xpath=//span[@aria-label='Unread message' or contains(@aria-label, 'unread')]",
+    "recent_chat_titles": "xpath=//div[@role='listitem']//span[@title and @dir='auto']",
+    "new_chat_button": "xpath=//span[@data-icon='new-chat-outline']",
+    "contact_list_item": "xpath=//div[@role='listitem']",
+    "contact_name": "xpath=.//span[@dir='auto']",
+    "contact_subtitle": "xpath=.//span[contains(@class, 'selectable-text')]"
+}
